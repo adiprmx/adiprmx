@@ -15,11 +15,6 @@
   <a href="https://youtube.com/@adiprmx"><img src="assets/icons/youtube-tile.svg" width="36" alt="YouTube" /></a>
 </p>
 
-
-
-> [!NOTE]
-> Everything here is a personal hobby project — designed, built, and shipped from a single phone. No company, no team. One person, building in public.
-
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
 ## About
@@ -32,72 +27,19 @@ Everything I release is free. I work by one rule: no result is better than a car
 
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
-## Currently building
+## Projects
 
-### Atlys · `Live`
-
-Public API platform — **1,549 live capabilities**[^1], one consistent response envelope, zero vendor keys. Everything else I ship stands on top of it.
-
-[<kbd>atlys.ai.id</kbd>](https://atlys.ai.id)
-
-### Mahar · `Live`
-
-Digital wedding invitations — cinematic, photo-forward, built for a million guests to open without a hiccup.
-
-[<kbd>mahar.atlys.ai.id</kbd>](https://mahar.atlys.ai.id)
-
-### NGL Infinity · `Live`
-
-NGL dashboard & automation suite — smart account search with confidence scores, a send engine with a retry queue, and a bilingual console.
-
-[<kbd>ngl.atlys.ai.id</kbd>](https://ngl.atlys.ai.id)
-
-### PUKI-ROUTE · `Live`
-
-OpenAI-compatible AI API gateway with a client portal, key management, and quota tracking. Fully self-standing — it rides on nothing.
-
-[<kbd>puki.atlys.ai.id</kbd>](https://puki.atlys.ai.id)
-
-### AdipMusic · `Live`
-
-My music home — production, mixing, and a self-run store, on air since 2024.
-
-[<kbd>adipmusic.my.id</kbd>](https://adipmusic.my.id)
-
-<img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
-
-## The ecosystem
-
-One platform, three products on top of it, one music home beside it:
-
-```mermaid
-flowchart TB
-    A["Atlys — API platform"] --> M["Mahar — invitations"]
-    A --> N["NGL Infinity — dashboard"]
-    A --> P["PUKI-ROUTE — AI gateway"]
-```
-
-<details>
-<summary>Every Atlys response speaks the same envelope</summary>
-
-```json
-{
-  "ok": true,
-  "code": 200,
-  "message": "OK",
-  "data": {},
-  "meta": {}
-}
-```
-
-Same shape, honest HTTP status, no matter which of the 1,549 capabilities answered.
-
-</details>
+| Project | What it is | Status |
+|---|---|---|
+| **[Atlys](https://atlys.ai.id)** | Public API platform — 1,549 live capabilities, one response envelope, zero vendor keys. | `Live` |
+| **[Mahar](https://mahar.atlys.ai.id)** | Digital wedding invitations. | `Live` |
+| **[NGL Infinity](https://ngl.atlys.ai.id)** | NGL dashboard and automation suite. | `Live` |
+| **[PUKI-ROUTE](https://puki.atlys.ai.id)** | OpenAI-compatible AI API gateway. | `Live` |
+| **[AdipMusic](https://adipmusic.my.id)** | Music production and store. | `Live` |
 
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
 ## Tech stack
-
 
 | Area | Tools |
 |---|---|
@@ -132,7 +74,5 @@ Same shape, honest HTTP status, no matter which of the 1,549 capabilities answer
 <p align="center">
   [<kbd>GitHub @adiprmx</kbd>](https://github.com/adiprmx) · [<kbd>Portfolio</kbd>](https://portofolio-adip.vercel.app) · [<kbd>adiprmx@gmail.com</kbd>](mailto:adiprmx@gmail.com)
 </p>
-
-[^1]: Counted from the live Atlys registry, December 2026.
 
 <!-- thanks for scrolling this far — adip -->
