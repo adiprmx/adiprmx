@@ -6,10 +6,6 @@
 
 ## About
 
-<p align="center">
-  <img width="46%" src="https://github-readme-stats.vercel.app/api?username=adiprmx&show_icons=true&hide_border=true&border_radius=10&bg_color=0d1117&title_color=ffffff&icon_color=c9d1d9&text_color=c9d1d9" alt="github stats" />
-</p>
-
 <p align="center">I'm Nadhif, known online as adip. I design and build software with nothing but a phone.</p>
 
 <p align="center">Everything I release is free. I work by one rule: no result is better than a careless result.</p>
@@ -53,7 +49,6 @@
 
 <p align="center">
   <img height="165" src="https://streak-stats.demolab.com?user=adiprmx&hide_border=true&border_radius=10&background=0d1117&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=c9d1d9&currStreakLabel=ffffff&sideLabels=8b949e&dates=8b949e" alt="github streak" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adiprmx&layout=compact&hide_border=true&border_radius=10&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="top languages" />
 </p>
 
 <picture>
