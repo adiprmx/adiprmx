@@ -16,11 +16,11 @@
 
 | | What it is | Status |
 |---|---|---|
-| <a href="https://atlys.ai.id"><img src="assets/icons/atlys.svg" width="44" alt="Atlys" /></a> | Public API platform — 1,549 live capabilities, one response envelope, zero vendor keys. | `Live` |
-| <a href="https://mahar.atlys.ai.id"><img src="assets/icons/mahar.png" width="44" alt="Mahar" /></a> | Digital wedding invitations. | `Live` |
-| <a href="https://ngl.atlys.ai.id"><img src="assets/icons/ngl.png" width="44" alt="NGL Infinity" /></a> | NGL dashboard and automation suite. | `Live` |
-| <a href="https://puki.atlys.ai.id"><img src="assets/icons/puki.svg" width="44" alt="PUKI-ROUTE" /></a> | OpenAI-compatible AI API gateway. | `Live` |
-| <a href="https://adipmusic.my.id"><img src="assets/icons/adipmusic.ico" width="44" alt="AdipMusic" /></a> | Music production and store. | `Live` |
+| <a href="https://atlys.ai.id"><img src="assets/icons/atlys.svg" width="44" alt="Atlys" /></a> | Public API platform — 1,549 live capabilities, one response envelope, zero vendor keys. | <img src="assets/live.svg" height="20" alt="Live" /> |
+| <a href="https://mahar.atlys.ai.id"><img src="assets/icons/mahar.png" width="44" alt="Mahar" /></a> | Digital wedding invitations. | <img src="assets/live.svg" height="20" alt="Live" /> |
+| <a href="https://ngl.atlys.ai.id"><img src="assets/icons/ngl.png" width="44" alt="NGL Infinity" /></a> | NGL dashboard and automation suite. | <img src="assets/live.svg" height="20" alt="Live" /> |
+| <a href="https://puki.atlys.ai.id"><img src="assets/icons/puki.svg" width="44" alt="PUKI-ROUTE" /></a> | OpenAI-compatible AI API gateway. | <img src="assets/live.svg" height="20" alt="Live" /> |
+| <a href="https://adipmusic.my.id"><img src="assets/icons/adipmusic.ico" width="44" alt="AdipMusic" /></a> | Music production and store. | <img src="assets/live.svg" height="20" alt="Live" /> |
 
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
