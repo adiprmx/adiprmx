@@ -32,39 +32,52 @@ Everything I release is free. I work by one rule: no result is better than a car
 
 ## Currently building
 
-### <img src="assets/icons/atlys.svg" width="20" alt="" /> Atlys · `Live`
+### Atlys · `Live`
 
-Public API platform — **1,549 live capabilities**, one consistent response envelope, zero vendor keys. Everything else I ship stands on top of it.
+Public API platform — <mark>**1,549 live capabilities**</mark>[^1], one consistent response envelope, zero vendor keys. Everything else I ship stands on top of it.
+
+`Cloudflare Workers` · `TypeScript` · `KV`
 
 [<kbd>atlys.ai.id</kbd>](https://atlys.ai.id)
 
-### <img src="assets/icons/mahar.png" width="20" alt="" /> Mahar · `Live`
+### Mahar · `Live`
 
 Digital wedding invitations — cinematic, photo-forward, built for a million guests to open without a hiccup.
 
+`Next.js` · `Supabase` · `Turnstile`
+
 [<kbd>mahar.atlys.ai.id</kbd>](https://mahar.atlys.ai.id)
 
-### <img src="assets/icons/ngl.png" width="20" alt="" /> NGL Infinity · `Live`
+### NGL Infinity · `Live`
 
 NGL dashboard & automation suite — smart account search with confidence scores, a send engine with a retry queue, and a bilingual console.
 
+`Python` · `Cloudflare Workers` · `Supabase`
+
 [<kbd>ngl.atlys.ai.id</kbd>](https://ngl.atlys.ai.id)
 
-### <img src="assets/icons/puki.svg" width="20" alt="" /> PUKI-ROUTE · `Live`
+### PUKI-ROUTE · `Live`
 
 OpenAI-compatible AI API gateway with a client portal, key management, and quota tracking. Fully self-standing — it rides on nothing.
 
+`AI gateway` · `nika- keys` · `USD/IDR cost tracking`
+
 [<kbd>puki.atlys.ai.id</kbd>](https://puki.atlys.ai.id)
 
-### <img src="assets/icons/adipmusic.ico" width="20" alt="" /> AdipMusic · `Live`
+### AdipMusic · `Live`
 
-My music home — production, mixing, and a self-run store, on air since 2024.
+My music home — production, mixing, and a self-run store, on air since <mark>2024</mark>.
+
+`FL Studio` · `Ableton` · `Self-hosted store`
 
 [<kbd>adipmusic.my.id</kbd>](https://adipmusic.my.id)
 
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
 ## The ecosystem
+
+> [!IMPORTANT]
+> Everything I release is **free** — no paywalls, no trials, no "pro" tier. If it has my name on it, anyone can use it.
 
 One platform, three products on top of it, one music home beside it:
 
@@ -129,5 +142,7 @@ Same shape, honest HTTP status, no matter which of the 1,549 capabilities answer
 <p align="center">
   [<kbd>GitHub @adiprmx</kbd>](https://github.com/adiprmx) · [<kbd>Portfolio</kbd>](https://portofolio-adip.vercel.app) · [<kbd>adiprmx@gmail.com</kbd>](mailto:adiprmx@gmail.com)
 </p>
+
+[^1]: Counted from the live Atlys registry, December 2026.
 
 <!-- thanks for scrolling this far — adip -->
