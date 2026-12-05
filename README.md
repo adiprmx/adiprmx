@@ -1,16 +1,11 @@
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/hero-custom.svg" alt="ADIP RMX — code from phone, infinite ambition" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1300&color=FFFFFF&center=true&vCenter=true&width=600&letterSpacing=0.04em&lines=Hey%2C+I%27m+adip.;I+build+with+just+a+phone.;Everything+I+make+is+free." alt="Typing SVG" />
+  [<kbd>Portfolio</kbd>](https://portofolio-adip.vercel.app) · [<kbd>Atlys</kbd>](https://atlys.ai.id) · [<kbd>Mahar</kbd>](https://mahar.atlys.ai.id) · [<kbd>NGL Infinity</kbd>](https://ngl.atlys.ai.id) · [<kbd>PUKI-ROUTE</kbd>](https://puki.atlys.ai.id) · [<kbd>AdipMusic</kbd>](https://adipmusic.my.id)
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/adiprmx?label=followers&style=flat-square&color=8b949e" alt="github followers" />
-  <img src="https://img.shields.io/badge/dynamic/json?label=cari%20stars&query=%24.stargazers_count&url=https://api.github.com/repos/adiprmx/cari&color=ffffff&labelColor=0d1117&style=flat-square" alt="cari stars live" />
-  <img src="https://img.shields.io/badge/dynamic/json?label=atlys%20stars&query=%24.stargazers_count&url=https://api.github.com/repos/adiprmx/atlys&color=ffffff&labelColor=0d1117&style=flat-square" alt="atlys stars live" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fitsadip.pythonanywhere.com%2Fhealth&query=%24.version&label=cari+engine&color=ffffff&labelColor=0d1117&style=flat-square" alt="cari engine version live" />
-  <img src="https://img.shields.io/github/actions/workflow/status/adiprmx/adiprmx/snake.yml?label=snake&style=flat-square&color=ffffff&labelColor=0d1117&logo=githubactions&logoColor=white" alt="snake workflow status" />
-</p>
+> [!NOTE]
+> Everything here is a personal hobby project — designed, built, and shipped from a single phone. No company, no team. One person, building in public.
 
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
@@ -26,34 +21,23 @@ Everything I release is free. I work by one rule: no result is better than a car
 
 ## Currently building
 
-| Project | Description | Status |
+| Project | What it is | Status |
 |---|---|---|
-| **[atlys](https://github.com/adiprmx/atlys)** | 47 skills for AI coding agents across design, writing, and engineering. | Live |
-| **[CARI](https://adiprmx.github.io/cari/)** | Personal search engine. | Live |
-| **[adip-tools](https://tools.adipmusic.my.id/)** | 300 free tools that run entirely in the browser: security, converters, calculators, DJ tools. | Live |
-| **SYNAPSE** | AI bot for Telegram and Discord, powered by a local LLM. | In progress |
-
-<img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
-
-## Showcase
-
-<p align="center">
-  <a href="https://github.com/adiprmx/atlys"><img src="https://github-readme-stats.vercel.app/api/pin/?username=adiprmx&repo=atlys&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=c9d1d9&hide_border=true&border_radius=10" alt="atlys" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/adiprmx/ireng"><img src="https://github-readme-stats.vercel.app/api/pin/?username=adiprmx&repo=ireng&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=c9d1d9&hide_border=true&border_radius=10" alt="ireng" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/adiprmx/adip-tools"><img src="https://github-readme-stats.vercel.app/api/pin/?username=adiprmx&repo=adip-tools&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=c9d1d9&hide_border=true&border_radius=10" alt="adip-tools" /></a>
-</p>
+| **[Atlys](https://atlys.ai.id)** | Public API platform — 1,549 live capabilities, one consistent response envelope, zero vendor keys. | `Live` |
+| **[Mahar](https://mahar.atlys.ai.id)** | Digital wedding invitations. | `Live` |
+| **[NGL Infinity](https://ngl.atlys.ai.id)** | NGL dashboard & automation suite — smart account search, a send engine with a retry queue, and a bilingual console. | `Live` |
+| **[PUKI-ROUTE](https://puki.atlys.ai.id)** | OpenAI-compatible AI API gateway with a client portal, key management, and quota tracking. Fully self-standing. | `Live` |
+| **[AdipMusic](https://adipmusic.my.id)** | My music home — production, mixing, and a self-run store. | `Live` |
 
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
 ## Tech stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,html,css,py&theme=dark&perline=4" alt="tech stack: javascript, html, css, python" />
-</p>
+| Area | Tools |
+|---|---|
+| Interface | `Astro` · `Svelte` · `Tailwind CSS v4` · `GSAP` · `TypeScript` · `Vanilla JS` |
+| Backend & data | `Python` · `Supabase` · `PostgreSQL` · `REST API` · `Vercel Serverless` · `Cloudflare` |
+| Ops & creative | `Git` · `GitHub Actions` · `Vercel` · `Figma` · `FL Studio` · `Ableton` |
 
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
@@ -71,9 +55,7 @@ Everything I release is free. I work by one rule: no result is better than a car
 </picture>
 
 <p align="center">
-  <a href="https://github.com/adiprmx"><img src="https://img.shields.io/badge/GitHub-%40adiprmx-ffffff?style=flat-square&logo=github&logoColor=white" alt="github" /></a>
-  <a href="https://adiprmx.github.io/cari/"><img src="https://img.shields.io/badge/CARI-Live_Demo-ffffff?style=flat-square" alt="cari live demo" /></a>
-  <a href="https://tools.adipmusic.my.id/"><img src="https://img.shields.io/badge/ADIP_Tools-Live_Demo-ffffff?style=flat-square" alt="adip-tools live demo" /></a>
+  [<kbd>GitHub @adiprmx</kbd>](https://github.com/adiprmx) · [<kbd>Portfolio</kbd>](https://portofolio-adip.vercel.app) · [<kbd>adiprmx@gmail.com</kbd>](mailto:adiprmx@gmail.com)
 </p>
 
 <!-- thanks for scrolling this far — adip -->
