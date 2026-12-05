@@ -60,11 +60,17 @@ Everything I release is free. I work by one rule: no result is better than a car
 
 ## Support
 
-<img src="assets/qris.png" width="220" alt="QRIS" />
+<p align="center">
+  <img src="assets/qris.png" width="220" alt="QRIS" />
+</p>
 
-Scan the QRIS above — any amount goes directly to me. Thank you.
+<p align="center">Scan the QRIS above — any amount goes directly to me. Thank you.</p>
 
-[<kbd>SociaBuzz — QRIS, e-wallets & international cards</kbd>](https://sociabuzz.com/adiprmx/tribe) · [<kbd>Saweria — QRIS & e-wallets</kbd>](https://saweria.co/adiprmx)
+<p align="center">
+  <a href="https://sociabuzz.com/adiprmx/tribe"><img src="assets/sociabuzz-logo.png" height="40" alt="SociaBuzz" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://saweria.co/adiprmx"><img src="assets/saweria-icon.png" height="48" alt="Saweria" /></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/adiprmx"><img src="assets/icons/github-tile.svg" width="32" alt="GitHub" /></a>
@@ -73,7 +79,7 @@ Scan the QRIS above — any amount goes directly to me. Thank you.
 </p>
 
 <p align="center">
-  [<kbd>Portfolio</kbd>](https://portofolio-adip.vercel.app) · [<kbd>adiprmx@gmail.com</kbd>](mailto:adiprmx@gmail.com)
+  <a href="https://portofolio-adip.vercel.app"><kbd>Portfolio</kbd></a> · <a href="mailto:adiprmx@gmail.com"><kbd>adiprmx@gmail.com</kbd></a>
 </p>
 
 <!-- thanks for scrolling this far — adip -->
