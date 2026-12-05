@@ -15,6 +15,13 @@
   <a href="https://youtube.com/@adiprmx"><img src="assets/icons/youtube-tile.svg" width="36" alt="YouTube" /></a>
 </p>
 
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/adiprmx?label=followers&style=flat-square&color=8b949e" alt="github followers" />
+  <img src="https://img.shields.io/badge/builder-phone--only-ffffff?style=flat-square&labelColor=0d1117" alt="phone-only builder" />
+  <img src="https://img.shields.io/github/actions/workflow/status/adiprmx/adiprmx/snake.yml?label=snake&style=flat-square&color=ffffff&labelColor=0d1117&logo=githubactions&logoColor=white" alt="snake workflow status" />
+</p>
+
 > [!NOTE]
 > Everything here is a personal hobby project — designed, built, and shipped from a single phone. No company, no team. One person, building in public.
 
@@ -32,6 +39,8 @@ Everything I release is free. I work by one rule: no result is better than a car
 
 ## Currently building
 
+<img src="assets/bars/atlys.svg" width="100%" height="6" alt="" />
+
 ### Atlys · `Live`
 
 Public API platform — <mark>**1,549 live capabilities**</mark>[^1], one consistent response envelope, zero vendor keys. Everything else I ship stands on top of it.
@@ -39,6 +48,8 @@ Public API platform — <mark>**1,549 live capabilities**</mark>[^1], one consis
 `Cloudflare Workers` · `TypeScript` · `KV`
 
 [<kbd>atlys.ai.id</kbd>](https://atlys.ai.id)
+
+<img src="assets/bars/mahar.svg" width="100%" height="6" alt="" />
 
 ### Mahar · `Live`
 
@@ -48,6 +59,8 @@ Digital wedding invitations — cinematic, photo-forward, built for a million gu
 
 [<kbd>mahar.atlys.ai.id</kbd>](https://mahar.atlys.ai.id)
 
+<img src="assets/bars/ngl.svg" width="100%" height="6" alt="" />
+
 ### NGL Infinity · `Live`
 
 NGL dashboard & automation suite — smart account search with confidence scores, a send engine with a retry queue, and a bilingual console.
@@ -56,6 +69,8 @@ NGL dashboard & automation suite — smart account search with confidence scores
 
 [<kbd>ngl.atlys.ai.id</kbd>](https://ngl.atlys.ai.id)
 
+<img src="assets/bars/puki.svg" width="100%" height="6" alt="" />
+
 ### PUKI-ROUTE · `Live`
 
 OpenAI-compatible AI API gateway with a client portal, key management, and quota tracking. Fully self-standing — it rides on nothing.
@@ -63,6 +78,8 @@ OpenAI-compatible AI API gateway with a client portal, key management, and quota
 `AI gateway` · `nika- keys` · `USD/IDR cost tracking`
 
 [<kbd>puki.atlys.ai.id</kbd>](https://puki.atlys.ai.id)
+
+<img src="assets/bars/adipmusic.svg" width="100%" height="6" alt="" />
 
 ### AdipMusic · `Live`
 
@@ -108,6 +125,8 @@ Same shape, honest HTTP status, no matter which of the 1,549 capabilities answer
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
 ## Tech stack
+
+<img src="https://skillicons.dev/icons?i=astro,svelte,tailwind,ts,js,html,css,py,supabase,postgres,cloudflare,vercel,git,githubactions,figma&theme=dark&perline=8" alt="tech stack: Astro, Svelte, Tailwind, TypeScript, JavaScript, HTML, CSS, Python, Supabase, PostgreSQL, Cloudflare, Vercel, Git, GitHub Actions, Figma" />
 
 | Area | Tools |
 |---|---|
