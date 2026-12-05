@@ -1,19 +1,6 @@
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/hero-custom.svg" alt="ADIP RMX — code from phone, infinite ambition" />
 
-<p align="center">
-  [<kbd>Portfolio</kbd>](https://portofolio-adip.vercel.app) · [<kbd>Atlys</kbd>](https://atlys.ai.id) · [<kbd>Mahar</kbd>](https://mahar.atlys.ai.id) · [<kbd>NGL Infinity</kbd>](https://ngl.atlys.ai.id) · [<kbd>PUKI-ROUTE</kbd>](https://puki.atlys.ai.id) · [<kbd>AdipMusic</kbd>](https://adipmusic.my.id)
-</p>
 
-<p align="center">
-  <a href="https://atlys.ai.id"><img src="assets/icons/atlys.svg" width="36" alt="Atlys" /></a>
-  <a href="https://mahar.atlys.ai.id"><img src="assets/icons/mahar.png" width="36" alt="Mahar" /></a>
-  <a href="https://ngl.atlys.ai.id"><img src="assets/icons/ngl.png" width="36" alt="NGL Infinity" /></a>
-  <a href="https://puki.atlys.ai.id"><img src="assets/icons/puki.svg" width="36" alt="PUKI-ROUTE" /></a>
-  <a href="https://adipmusic.my.id"><img src="assets/icons/adipmusic.ico" width="36" alt="AdipMusic" /></a>
-  <a href="https://github.com/adiprmx"><img src="assets/icons/github-tile.svg" width="36" alt="GitHub" /></a>
-  <a href="https://instagram.com/adip.ori"><img src="assets/icons/instagram-tile.svg" width="36" alt="Instagram" /></a>
-  <a href="https://youtube.com/@adiprmx"><img src="assets/icons/youtube-tile.svg" width="36" alt="YouTube" /></a>
-</p>
 
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
@@ -29,13 +16,13 @@ Everything I release is free. I work by one rule: no result is better than a car
 
 ## Projects
 
-| Project | What it is | Status |
-|---|---|---|
-| **[Atlys](https://atlys.ai.id)** | Public API platform — 1,549 live capabilities, one response envelope, zero vendor keys. | `Live` |
-| **[Mahar](https://mahar.atlys.ai.id)** | Digital wedding invitations. | `Live` |
-| **[NGL Infinity](https://ngl.atlys.ai.id)** | NGL dashboard and automation suite. | `Live` |
-| **[PUKI-ROUTE](https://puki.atlys.ai.id)** | OpenAI-compatible AI API gateway. | `Live` |
-| **[AdipMusic](https://adipmusic.my.id)** | Music production and store. | `Live` |
+| | Project | What it is | Status |
+|---|---|---|---|
+| <a href="https://atlys.ai.id"><img src="assets/icons/atlys.svg" width="26" alt="Atlys" /></a> | **[Atlys](https://atlys.ai.id)** | Public API platform — 1,549 live capabilities, one response envelope, zero vendor keys. | `Live` |
+| <a href="https://mahar.atlys.ai.id"><img src="assets/icons/mahar.png" width="26" alt="Mahar" /></a> | **[Mahar](https://mahar.atlys.ai.id)** | Digital wedding invitations. | `Live` |
+| <a href="https://ngl.atlys.ai.id"><img src="assets/icons/ngl.png" width="26" alt="NGL Infinity" /></a> | **[NGL Infinity](https://ngl.atlys.ai.id)** | NGL dashboard and automation suite. | `Live` |
+| <a href="https://puki.atlys.ai.id"><img src="assets/icons/puki.svg" width="26" alt="PUKI-ROUTE" /></a> | **[PUKI-ROUTE](https://puki.atlys.ai.id)** | OpenAI-compatible AI API gateway. | `Live` |
+| <a href="https://adipmusic.my.id"><img src="assets/icons/adipmusic.ico" width="26" alt="AdipMusic" /></a> | **[AdipMusic](https://adipmusic.my.id)** | Music production and store. | `Live` |
 
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
@@ -72,7 +59,13 @@ Everything I release is free. I work by one rule: no result is better than a car
 </picture>
 
 <p align="center">
-  [<kbd>GitHub @adiprmx</kbd>](https://github.com/adiprmx) · [<kbd>Portfolio</kbd>](https://portofolio-adip.vercel.app) · [<kbd>adiprmx@gmail.com</kbd>](mailto:adiprmx@gmail.com)
+  <a href="https://github.com/adiprmx"><img src="assets/icons/github-tile.svg" width="32" alt="GitHub" /></a>
+  <a href="https://instagram.com/adip.ori"><img src="assets/icons/instagram-tile.svg" width="32" alt="Instagram" /></a>
+  <a href="https://youtube.com/@adiprmx"><img src="assets/icons/youtube-tile.svg" width="32" alt="YouTube" /></a>
+</p>
+
+<p align="center">
+  [<kbd>Portfolio</kbd>](https://portofolio-adip.vercel.app) · [<kbd>adiprmx@gmail.com</kbd>](mailto:adiprmx@gmail.com)
 </p>
 
 <!-- thanks for scrolling this far — adip -->
