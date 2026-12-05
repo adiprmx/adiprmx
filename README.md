@@ -64,7 +64,7 @@ Everything I release is free. I work by one rule: no result is better than a car
 
 Scan the QRIS above — any amount goes directly to me. Thank you.
 
-[<kbd>SociaBuzz — QRIS, e-wallets & international cards</kbd>](https://sociabuzz.com/adiprmx/tribe)
+[<kbd>SociaBuzz — QRIS, e-wallets & international cards</kbd>](https://sociabuzz.com/adiprmx/tribe) · [<kbd>Saweria — QRIS & e-wallets</kbd>](https://saweria.co/adiprmx)
 
 <p align="center">
   <a href="https://github.com/adiprmx"><img src="assets/icons/github-tile.svg" width="32" alt="GitHub" /></a>
