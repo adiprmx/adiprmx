@@ -16,13 +16,13 @@ Everything I release is free. I work by one rule: no result is better than a car
 
 ## Projects
 
-| | Project | What it is | Status |
-|---|---|---|---|
-| <a href="https://atlys.ai.id"><img src="assets/icons/atlys.svg" width="26" alt="Atlys" /></a> | **[Atlys](https://atlys.ai.id)** | Public API platform — 1,549 live capabilities, one response envelope, zero vendor keys. | `Live` |
-| <a href="https://mahar.atlys.ai.id"><img src="assets/icons/mahar.png" width="26" alt="Mahar" /></a> | **[Mahar](https://mahar.atlys.ai.id)** | Digital wedding invitations. | `Live` |
-| <a href="https://ngl.atlys.ai.id"><img src="assets/icons/ngl.png" width="26" alt="NGL Infinity" /></a> | **[NGL Infinity](https://ngl.atlys.ai.id)** | NGL dashboard and automation suite. | `Live` |
-| <a href="https://puki.atlys.ai.id"><img src="assets/icons/puki.svg" width="26" alt="PUKI-ROUTE" /></a> | **[PUKI-ROUTE](https://puki.atlys.ai.id)** | OpenAI-compatible AI API gateway. | `Live` |
-| <a href="https://adipmusic.my.id"><img src="assets/icons/adipmusic.ico" width="26" alt="AdipMusic" /></a> | **[AdipMusic](https://adipmusic.my.id)** | Music production and store. | `Live` |
+| | What it is | Status |
+|---|---|---|
+| <a href="https://atlys.ai.id"><img src="assets/icons/atlys.svg" width="44" alt="Atlys" /></a> | Public API platform — 1,549 live capabilities, one response envelope, zero vendor keys. | `Live` |
+| <a href="https://mahar.atlys.ai.id"><img src="assets/icons/mahar.png" width="44" alt="Mahar" /></a> | Digital wedding invitations. | `Live` |
+| <a href="https://ngl.atlys.ai.id"><img src="assets/icons/ngl.png" width="44" alt="NGL Infinity" /></a> | NGL dashboard and automation suite. | `Live` |
+| <a href="https://puki.atlys.ai.id"><img src="assets/icons/puki.svg" width="44" alt="PUKI-ROUTE" /></a> | OpenAI-compatible AI API gateway. | `Live` |
+| <a href="https://adipmusic.my.id"><img src="assets/icons/adipmusic.ico" width="44" alt="AdipMusic" /></a> | Music production and store. | `Live` |
 
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
