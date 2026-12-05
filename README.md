@@ -6,11 +6,13 @@
 
 ## About
 
-<img align="right" width="46%" src="https://github-readme-stats.vercel.app/api?username=adiprmx&show_icons=true&hide_border=true&border_radius=10&bg_color=0d1117&title_color=ffffff&icon_color=c9d1d9&text_color=c9d1d9" alt="github stats" />
+<p align="center">
+  <img width="46%" src="https://github-readme-stats.vercel.app/api?username=adiprmx&show_icons=true&hide_border=true&border_radius=10&bg_color=0d1117&title_color=ffffff&icon_color=c9d1d9&text_color=c9d1d9" alt="github stats" />
+</p>
 
-I'm Nadhif, known online as adip. I design and build software with nothing but a phone.
+<p align="center">I'm Nadhif, known online as adip. I design and build software with nothing but a phone.</p>
 
-Everything I release is free. I work by one rule: no result is better than a careless result.
+<p align="center">Everything I release is free. I work by one rule: no result is better than a careless result.</p>
 
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
@@ -28,11 +30,12 @@ Everything I release is free. I work by one rule: no result is better than a car
 
 ## Tech stack
 
-| Area | Tools |
-|---|---|
-| Interface | `Astro` · `Svelte` · `Tailwind CSS v4` · `GSAP` · `TypeScript` · `Vanilla JS` |
-| Backend & data | `Python` · `Supabase` · `PostgreSQL` · `REST API` · `Vercel Serverless` · `Cloudflare` |
-| Ops & creative | `Git` · `GitHub Actions` · `Vercel` · `Figma` · `FL Studio` · `Ableton` |
+<table align="center">
+  <tr><th align="center">Area</th><th align="center">Tools</th></tr>
+  <tr><td align="center">Interface</td><td align="center"><code>Astro</code> · <code>Svelte</code> · <code>Tailwind CSS v4</code> · <code>GSAP</code> · <code>TypeScript</code> · <code>Vanilla JS</code></td></tr>
+  <tr><td align="center">Backend & data</td><td align="center"><code>Python</code> · <code>Supabase</code> · <code>PostgreSQL</code> · <code>REST API</code> · <code>Vercel Serverless</code> · <code>Cloudflare</code></td></tr>
+  <tr><td align="center">Ops & creative</td><td align="center"><code>Git</code> · <code>GitHub Actions</code> · <code>Vercel</code> · <code>Figma</code> · <code>FL Studio</code> · <code>Ableton</code></td></tr>
+</table>
 
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
