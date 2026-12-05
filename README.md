@@ -58,6 +58,12 @@ Everything I release is free. I work by one rule: no result is better than a car
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/github-snake.svg" />
 </picture>
 
+## Support
+
+<img src="assets/qris.png" width="220" alt="QRIS" />
+
+Scan the QRIS above — any amount goes directly to me. Thank you.
+
 <p align="center">
   <a href="https://github.com/adiprmx"><img src="assets/icons/github-tile.svg" width="32" alt="GitHub" /></a>
   <a href="https://instagram.com/adip.ori"><img src="assets/icons/instagram-tile.svg" width="32" alt="Instagram" /></a>
