@@ -41,10 +41,11 @@
 
 ## Experience
 
-| Period | Role | Where |
-|---|---|---|
-| 2024 — now | Founder | AdipMusic & Atlys |
-| 2024 — now | Music Producer | ADIP RMX / Adip Lowkey |
+<table align="center">
+  <tr><th align="center">Period</th><th align="center">Role</th><th align="center">Where</th></tr>
+  <tr><td align="center">2024 — now</td><td align="center">Founder</td><td align="center">AdipMusic &amp; Atlys</td></tr>
+  <tr><td align="center">2024 — now</td><td align="center">Music Producer</td><td align="center">ADIP RMX / Adip Lowkey</td></tr>
+</table>
 
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
