@@ -46,7 +46,7 @@
     <td align="center"><img src="assets/icons/tech/python.svg" width="36" alt="Python" /><br /><sub>Python</sub></td>
     <td align="center"><img src="assets/icons/tech/supabase.svg" width="36" alt="Supabase" /><br /><sub>Supabase</sub></td>
     <td align="center"><img src="assets/icons/tech/postgresql.svg" width="36" alt="PostgreSQL" /><br /><sub>PostgreSQL</sub></td>
-    <td align="center"><code>REST API</code></td>
+    <td align="center"><img src="assets/icons/tech/openapiinitiative.svg" width="36" alt="REST API" /><br /><sub>REST API</sub></td>
     <td align="center"><img src="assets/icons/tech/vercel.svg" width="36" alt="Vercel Serverless" /><br /><sub>Vercel Serverless</sub></td>
     <td align="center"><img src="assets/icons/tech/cloudflare.svg" width="36" alt="Cloudflare" /><br /><sub>Cloudflare</sub></td>
   </tr>
@@ -60,8 +60,9 @@
     <td align="center"><img src="assets/icons/tech/githubactions.svg" width="36" alt="GitHub Actions" /><br /><sub>GitHub Actions</sub></td>
     <td align="center"><img src="assets/icons/tech/vercel.svg" width="36" alt="Vercel" /><br /><sub>Vercel</sub></td>
     <td align="center"><img src="assets/icons/tech/figma.svg" width="36" alt="Figma" /><br /><sub>Figma</sub></td>
-    <td align="center"><code>FL Studio</code></td>
+    <td align="center"><img src="assets/icons/tech/flstudio.png" width="36" alt="FL Studio" /><br /><sub>FL Studio</sub></td>
     <td align="center"><img src="assets/icons/tech/abletonlive.svg" width="36" alt="Ableton" /><br /><sub>Ableton</sub></td>
+    <td align="center"><img src="assets/icons/tech/alightmotion.png" width="36" alt="Alight Motion" /><br /><sub>Alight Motion</sub></td>
   </tr>
 </table>
 
