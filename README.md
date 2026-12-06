@@ -86,6 +86,14 @@
 
 <p align="center"><code>2024 — now</code></p>
 
+<p align="center">
+  <img src="assets/icons/tech/alightmotion.png" width="30" height="30" alt="Alight Motion" />
+</p>
+
+<p align="center"><strong>Video Editor</strong> — Alight Motion</p>
+
+<p align="center"><code>2020 — now</code></p>
+
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
 ## Stats
