@@ -26,22 +26,65 @@
 
 ## Tech stack
 
+<p align="center"><strong>Interface</strong></p>
+
 <table align="center">
-  <tr><th align="center">Area</th><th align="center">Tools</th></tr>
-  <tr><td align="center">Interface</td><td align="center"><code>Astro</code> · <code>Svelte</code> · <code>Tailwind CSS v4</code> · <code>GSAP</code> · <code>TypeScript</code> · <code>Vanilla JS</code></td></tr>
-  <tr><td align="center">Backend & data</td><td align="center"><code>Python</code> · <code>Supabase</code> · <code>PostgreSQL</code> · <code>REST API</code> · <code>Vercel Serverless</code> · <code>Cloudflare</code></td></tr>
-  <tr><td align="center">Ops & creative</td><td align="center"><code>Git</code> · <code>GitHub Actions</code> · <code>Vercel</code> · <code>Figma</code> · <code>FL Studio</code> · <code>Ableton</code></td></tr>
+  <tr>
+    <td align="center"><img src="assets/icons/tech/astro.svg" width="36" alt="Astro" /><br /><sub>Astro</sub></td>
+    <td align="center"><img src="assets/icons/tech/svelte.svg" width="36" alt="Svelte" /><br /><sub>Svelte</sub></td>
+    <td align="center"><img src="assets/icons/tech/tailwindcss.svg" width="36" alt="Tailwind CSS v4" /><br /><sub>Tailwind CSS v4</sub></td>
+    <td align="center"><img src="assets/icons/tech/greensock.svg" width="36" alt="GSAP" /><br /><sub>GSAP</sub></td>
+    <td align="center"><img src="assets/icons/tech/typescript.svg" width="36" alt="TypeScript" /><br /><sub>TypeScript</sub></td>
+    <td align="center"><img src="assets/icons/tech/javascript.svg" width="36" alt="Vanilla JS" /><br /><sub>Vanilla JS</sub></td>
+  </tr>
+</table>
+
+<p align="center"><strong>Backend &amp; data</strong></p>
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="assets/icons/tech/python.svg" width="36" alt="Python" /><br /><sub>Python</sub></td>
+    <td align="center"><img src="assets/icons/tech/supabase.svg" width="36" alt="Supabase" /><br /><sub>Supabase</sub></td>
+    <td align="center"><img src="assets/icons/tech/postgresql.svg" width="36" alt="PostgreSQL" /><br /><sub>PostgreSQL</sub></td>
+    <td align="center"><code>REST API</code></td>
+    <td align="center"><img src="assets/icons/tech/vercel.svg" width="36" alt="Vercel Serverless" /><br /><sub>Vercel Serverless</sub></td>
+    <td align="center"><img src="assets/icons/tech/cloudflare.svg" width="36" alt="Cloudflare" /><br /><sub>Cloudflare</sub></td>
+  </tr>
+</table>
+
+<p align="center"><strong>Ops &amp; creative</strong></p>
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="assets/icons/tech/git.svg" width="36" alt="Git" /><br /><sub>Git</sub></td>
+    <td align="center"><img src="assets/icons/tech/githubactions.svg" width="36" alt="GitHub Actions" /><br /><sub>GitHub Actions</sub></td>
+    <td align="center"><img src="assets/icons/tech/vercel.svg" width="36" alt="Vercel" /><br /><sub>Vercel</sub></td>
+    <td align="center"><img src="assets/icons/tech/figma.svg" width="36" alt="Figma" /><br /><sub>Figma</sub></td>
+    <td align="center"><code>FL Studio</code></td>
+    <td align="center"><img src="assets/icons/tech/abletonlive.svg" width="36" alt="Ableton" /><br /><sub>Ableton</sub></td>
+  </tr>
 </table>
 
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
 ## Experience
 
-<table align="center">
-  <tr><th align="center">Period</th><th align="center">Role</th><th align="center">Where</th></tr>
-  <tr><td align="center">2024 — now</td><td align="center">Founder</td><td align="center">AdipMusic &amp; Atlys</td></tr>
-  <tr><td align="center">2024 — now</td><td align="center">Music Producer</td><td align="center">ADIP RMX / Adip Lowkey</td></tr>
-</table>
+<p align="center">
+  <a href="https://atlys.ai.id"><img src="assets/icons/atlys.svg" width="30" alt="Atlys" /></a>
+  <a href="https://adipmusic.my.id"><img src="assets/icons/adipmusic.ico" width="30" alt="AdipMusic" /></a>
+</p>
+
+<p align="center"><strong>Founder</strong> — AdipMusic &amp; Atlys</p>
+
+<p align="center"><code>2024 — now</code></p>
+
+<p align="center">
+  <a href="https://adipmusic.my.id"><img src="assets/icons/adipmusic.ico" width="30" alt="AdipMusic" /></a>
+</p>
+
+<p align="center"><strong>Music Producer</strong> — ADIP RMX / Adip Lowkey</p>
+
+<p align="center"><code>2024 — now</code></p>
 
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
