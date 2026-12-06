@@ -90,7 +90,7 @@
   <img src="assets/icons/tech/alightmotion.png" width="30" height="30" alt="Alight Motion" />
 </p>
 
-<p align="center"><strong>Video Editor</strong> — Alight Motion</p>
+<p align="center"><strong>Video Editor &amp; Graphic Designer</strong> — Alight Motion</p>
 
 <p align="center"><code>2020 — now</code></p>
 
