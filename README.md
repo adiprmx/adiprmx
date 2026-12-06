@@ -26,38 +26,45 @@
 
 ## Tech stack
 
-<table align="center">
-  <tr><td align="center" colspan="7"><strong>Interface</strong></td></tr>
-  <tr>
-    <td align="center" valign="top"><img src="assets/icons/tech/astro.png" width="36" height="36" alt="Astro" /><br /><sub>Astro</sub></td>
-    <td align="center" valign="top"><img src="assets/icons/tech/svelte.svg" width="36" height="36" alt="Svelte" /><br /><sub>Svelte</sub></td>
-    <td align="center" valign="top"><img src="assets/icons/tech/tailwindcss.svg" width="36" height="36" alt="Tailwind CSS v4" /><br /><sub>Tailwind CSS v4</sub></td>
-    <td align="center" valign="top"><img src="assets/icons/tech/greensock.svg" width="36" height="36" alt="GSAP" /><br /><sub>GSAP</sub></td>
-    <td align="center" valign="top"><img src="assets/icons/tech/typescript.svg" width="36" height="36" alt="TypeScript" /><br /><sub>TypeScript</sub></td>
-    <td align="center" valign="top"><img src="assets/icons/tech/javascript.svg" width="36" height="36" alt="Vanilla JS" /><br /><sub>Vanilla JS</sub></td>
-    <td></td>
-  </tr>
-  <tr><td align="center" colspan="7"><strong>Backend &amp; data</strong></td></tr>
-  <tr>
-    <td align="center" valign="top"><img src="assets/icons/tech/python.png" width="36" height="36" alt="Python" /><br /><sub>Python</sub></td>
-    <td align="center" valign="top"><img src="assets/icons/tech/supabase.svg" width="36" height="36" alt="Supabase" /><br /><sub>Supabase</sub></td>
-    <td align="center" valign="top"><img src="assets/icons/tech/postgresql.svg" width="36" height="36" alt="PostgreSQL" /><br /><sub>PostgreSQL</sub></td>
-    <td align="center" valign="top"><img src="assets/icons/tech/openapiinitiative.svg" width="36" height="36" alt="REST API" /><br /><sub>REST API</sub></td>
-    <td align="center" valign="top"><img src="assets/icons/tech/vercel.svg" width="36" height="36" alt="Vercel Serverless" /><br /><sub>Vercel Serverless</sub></td>
-    <td align="center" valign="top"><img src="assets/icons/tech/cloudflare.svg" width="36" height="36" alt="Cloudflare" /><br /><sub>Cloudflare</sub></td>
-    <td></td>
-  </tr>
-  <tr><td align="center" colspan="7"><strong>Ops &amp; creative</strong></td></tr>
-  <tr>
-    <td align="center" valign="top"><img src="assets/icons/tech/git.svg" width="36" height="36" alt="Git" /><br /><sub>Git</sub></td>
-    <td align="center" valign="top"><img src="assets/icons/tech/githubactions.svg" width="36" height="36" alt="GitHub Actions" /><br /><sub>GitHub Actions</sub></td>
-    <td align="center" valign="top"><img src="assets/icons/tech/vercel.svg" width="36" height="36" alt="Vercel" /><br /><sub>Vercel</sub></td>
-    <td align="center" valign="top"><img src="assets/icons/tech/figma.svg" width="36" height="36" alt="Figma" /><br /><sub>Figma</sub></td>
-    <td align="center" valign="top"><img src="assets/icons/tech/flstudio.png" width="36" height="36" alt="FL Studio" /><br /><sub>FL Studio</sub></td>
-    <td align="center" valign="top"><img src="assets/icons/tech/abletonlive.svg" width="36" height="36" alt="Ableton" /><br /><sub>Ableton</sub></td>
-    <td align="center" valign="top"><img src="assets/icons/tech/alightmotion.png" width="36" height="36" alt="Alight Motion" /><br /><sub>Alight Motion</sub></td>
-  </tr>
-</table>
+<p align="center"><strong>Interface</strong></p>
+
+<p align="center">
+  <img src="assets/icons/tech/astro.png" width="40" height="40" alt="Astro" />
+  <img src="assets/icons/tech/svelte.svg" width="40" height="40" alt="Svelte" />
+  <img src="assets/icons/tech/tailwindcss.svg" width="40" height="40" alt="Tailwind CSS v4" />
+  <img src="assets/icons/tech/greensock.svg" width="40" height="40" alt="GSAP" />
+  <img src="assets/icons/tech/typescript.svg" width="40" height="40" alt="TypeScript" />
+  <img src="assets/icons/tech/javascript.svg" width="40" height="40" alt="Vanilla JS" />
+</p>
+
+<p align="center"><code>Astro</code> · <code>Svelte</code> · <code>Tailwind CSS v4</code> · <code>GSAP</code> · <code>TypeScript</code> · <code>Vanilla JS</code></p>
+
+<p align="center"><strong>Backend &amp; data</strong></p>
+
+<p align="center">
+  <img src="assets/icons/tech/python.png" width="40" height="40" alt="Python" />
+  <img src="assets/icons/tech/supabase.svg" width="40" height="40" alt="Supabase" />
+  <img src="assets/icons/tech/postgresql.svg" width="40" height="40" alt="PostgreSQL" />
+  <img src="assets/icons/tech/openapiinitiative.svg" width="40" height="40" alt="REST API" />
+  <img src="assets/icons/tech/vercel.svg" width="40" height="40" alt="Vercel Serverless" />
+  <img src="assets/icons/tech/cloudflare.svg" width="40" height="40" alt="Cloudflare" />
+</p>
+
+<p align="center"><code>Python</code> · <code>Supabase</code> · <code>PostgreSQL</code> · <code>REST API</code> · <code>Vercel Serverless</code> · <code>Cloudflare</code></p>
+
+<p align="center"><strong>Ops &amp; creative</strong></p>
+
+<p align="center">
+  <img src="assets/icons/tech/git.svg" width="40" height="40" alt="Git" />
+  <img src="assets/icons/tech/githubactions.svg" width="40" height="40" alt="GitHub Actions" />
+  <img src="assets/icons/tech/vercel.svg" width="40" height="40" alt="Vercel" />
+  <img src="assets/icons/tech/figma.svg" width="40" height="40" alt="Figma" />
+  <img src="assets/icons/tech/flstudio.png" width="40" height="40" alt="FL Studio" />
+  <img src="assets/icons/tech/abletonlive.svg" width="40" height="40" alt="Ableton" />
+  <img src="assets/icons/tech/alightmotion.png" width="40" height="40" alt="Alight Motion" />
+</p>
+
+<p align="center"><code>Git</code> · <code>GitHub Actions</code> · <code>Vercel</code> · <code>Figma</code> · <code>FL Studio</code> · <code>Ableton</code> · <code>Alight Motion</code></p>
 <img src="https://raw.githubusercontent.com/adiprmx/adiprmx/main/assets/divider.svg" alt="" />
 
 ## Experience
