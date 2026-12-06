@@ -6,7 +6,7 @@
 
 ## About
 
-<p align="center">I'm Nadhif, known online as adip. I design and build software with nothing but a phone.</p>
+<p align="center"> Hi! I'm Nadhif, known online as adip. I design and build software with nothing but a phone.</p>
 
 <p align="center">Everything I release is free. I work by one rule: no result is better than a careless result.</p>
 
